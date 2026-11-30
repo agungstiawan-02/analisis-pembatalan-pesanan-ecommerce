@@ -51,7 +51,7 @@ Dua tafsiran awal saya revisi setelah data diperiksa ulang:
 - Rekomendasi adalah usulan berdasarkan pola data dan belum diuji.
 
 ## Cara Menjalankan Ulang
-1. Unduh dataset dari Kaggle (tautan di atas).
+1. Unduh dataset dari Kaggle (https://www.kaggle.com/datasets/bakitacos/indonesia-e-commerce-sales-and-shipping-20232025/code).
 2. Buka `analisis_pembatalan_pesanan.ipynb` di Google Colab, lalu unggah file zip dataset ke panel Files.
 3. Jalankan Runtime → Run all.
 
